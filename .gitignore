@@ -1,0 +1,12 @@
+# venv
+.venv/
+
+# dotenv (SECRET!)
+.env
+
+# python cache
+__pycache__/
+*.pyc
+
+# editor
+.vscode/
